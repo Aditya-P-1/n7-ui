@@ -1,0 +1,69 @@
+@import "tailwindcss";
+
+:root {
+  --background: #020b12;
+  --foreground: #f8fafc;
+
+  --primary: #0057ff;
+  --secondary: #0ea5e9;
+
+  --muted: #94a3b8;
+
+  --card: rgba(255, 255, 255, 0.04);
+  --border: rgba(255, 255, 255, 0.1);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  overflow-x: hidden;
+  background:
+    radial-gradient(circle at top right, rgba(0,87,255,0.12), transparent 40%),
+    radial-gradient(circle at bottom left, rgba(0,87,255,0.08), transparent 30%),
+    #000D12;
+}
+
+@keyframes marquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.animate-marquee {
+  animation: marquee 20s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+.container-width {
+  @apply max-w-[1200px] mx-auto px-4 md:px-6 lg:px-8;
+}
+
+@media (min-width: 768px) {
+  .container-width,
+  .page-center-nudge {
+    transform: translateX(10px);
+  }
+}
+
+.glass {
+  @apply bg-white/[0.04] backdrop-blur-xl border border-white/10;
+}
+
+.section-padding {
+  @apply py-24 md:py-32;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
