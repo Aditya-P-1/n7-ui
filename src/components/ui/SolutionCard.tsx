@@ -17,7 +17,7 @@ export default function SolutionCard({
         {description}
       </p>
 
-      <button className="mt-8 text-sm uppercase tracking-wider text-blue-400 transition hover:text-blue-300">
+      <button className="mt-8 inline-flex items-center justify-center text-center text-sm uppercase tracking-wider text-blue-400 transition hover:text-blue-300">
         Learn More →
       </button>
     </div>

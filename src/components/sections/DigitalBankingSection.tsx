@@ -36,14 +36,14 @@ export default function DigitalBankingSection() {
       <div className="page-center-nudge relative z-10 mx-auto flex w-full max-w-[692px] flex-col gap-16 px-6 md:px-0">
         
         {/* ROW 1: 3-Column Layout */}
-        <div className="grid items-center gap-7 md:grid-cols-[210px_176px_250px]">
+        <div className="grid items-center justify-items-center gap-7 md:grid-cols-[210px_176px_250px] md:justify-items-stretch">
           {/* Left: Main Header */}
           <motion.div 
             initial={{ opacity: 0, x: -35 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.7 }}
-            className="flex flex-col items-start self-start pt-6 text-left"
+            className="flex w-full max-w-[250px] flex-col items-start justify-self-start pt-6 text-left"
           >
             <h2 className="text-[24px] font-medium leading-[1.08] tracking-tight text-[#000D12] md:text-[30px]">
               Digital banking <br />
@@ -64,7 +64,7 @@ export default function DigitalBankingSection() {
               </Button>
             </div>
             
-            <button className="group mt-3 flex items-center text-[8px] font-bold uppercase tracking-widest text-[#0057FF] transition hover:text-blue-700">
+            <button className="group mt-3 inline-flex items-center justify-center text-center text-[8px] font-bold uppercase tracking-widest text-[#0057FF] transition hover:text-blue-700">
               LEARN MORE <span className="ml-2 group-hover:translate-x-1 transition-transform">→</span>
             </button>
           </motion.div>
@@ -88,7 +88,7 @@ export default function DigitalBankingSection() {
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.7 }}
-            className="flex flex-col items-start self-start pt-[78px] text-left md:pl-2"
+            className="w-full max-w-[250px] self-start text-left md:pt-[78px] md:pl-2"
           >
             <h3 className="max-w-[190px] text-[11px] font-semibold leading-[1.25] tracking-tight text-[#000D12] md:text-[12px]">
               Fully compliant with regulatory requirement
@@ -109,14 +109,14 @@ export default function DigitalBankingSection() {
         </div>
 
         {/* ROW 2: 2-Column Layout */}
-        <div className="grid items-center gap-7 md:grid-cols-[210px_176px_250px]">
+        <div className="grid items-center justify-items-center gap-7 md:grid-cols-[210px_176px_250px] md:justify-items-stretch">
           {/* Left Content */}
           <motion.div 
             initial={{ opacity: 0, x: -30 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.7 }}
-            className="col-start-2 max-w-[210px] self-start pt-[34px] md:-ml-[12px]"
+            className="w-full max-w-[250px] self-start md:col-start-2 md:max-w-[210px] md:-ml-[12px] md:pt-[34px]"
           >
             <h3 className="text-[12px] font-semibold leading-[1.25] tracking-tight text-[#000D12]">
               No legacy IT systems
@@ -139,7 +139,7 @@ export default function DigitalBankingSection() {
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.8 }}
-            className="col-start-3 flex justify-center md:justify-start"
+            className="flex justify-center md:col-start-3 md:justify-start"
           >
             <IPhone13ProFrame width={176} height={365} variant="black" showHomeIndicator={false}>
               <img src="/images/card-chart.png" alt="Banking App Analytics" className="h-full w-full object-cover" />
@@ -148,14 +148,14 @@ export default function DigitalBankingSection() {
         </div>
 
         {/* ROW 3: 2-Column Layout */}
-        <div className="grid items-center gap-7 md:grid-cols-[210px_176px_250px]">
+        <div className="grid items-center justify-items-center gap-7 md:grid-cols-[210px_176px_250px] md:justify-items-stretch">
           {/* Left Phone Mockup */}
           <motion.div 
             initial={{ opacity: 0, x: -40 }}
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.8 }}
-            className="col-start-2 flex justify-center md:justify-start"
+            className="flex justify-center md:col-start-2 md:justify-start"
           >
             <IPhone13ProFrame width={176} height={365} variant="black" showHomeIndicator={false}>
               <img src="/images/card-profile.png" alt="Banking App Profile" className="h-full w-full object-cover" />
@@ -168,7 +168,7 @@ export default function DigitalBankingSection() {
             whileInView={{ opacity: 1, x: 0 }}
             viewport={{ once: true }}
             transition={{ duration: 0.7 }}
-            className="col-start-3 max-w-[225px] self-start pt-[84px] md:pl-2"
+            className="w-full max-w-[250px] self-start md:col-start-3 md:max-w-[225px] md:pt-[84px] md:pl-2"
           >
             <h3 className="text-[12px] font-semibold leading-[1.25] tracking-tight text-[#000D12]">
               No traditional branches
@@ -205,7 +205,7 @@ export default function DigitalBankingSection() {
           <div className="relative z-10 grid items-center gap-10 md:grid-cols-[1fr_auto]">
             <div>
               <h2 className="text-[30px] font-medium leading-[1.18] tracking-tight md:text-[52px]">
-                <span className="whitespace-nowrap">Take the full advantage of</span> <br />
+                <span className="md:whitespace-nowrap">Take the full advantage of</span> <br />
                 going paper-less now.
               </h2>
               <p className="mt-7 max-w-[520px] text-[13px] leading-relaxed text-white/55">
@@ -214,10 +214,10 @@ export default function DigitalBankingSection() {
               </p>
             </div>
             <div className="flex flex-col gap-6 sm:flex-row">
-              <Button variant="outline" className="h-[50px] min-w-[208px] rounded-[8px] border-white/80 px-8 py-0 text-[13px]">
+              <Button variant="outline" className="h-[50px] w-full min-w-[208px] rounded-[8px] border-white/80 px-8 py-0 text-[13px] sm:w-auto">
                 CONTACT US
               </Button>
-              <Button variant="primary" className="h-[50px] min-w-[210px] rounded-[8px] px-8 py-0 text-[13px]">
+              <Button variant="primary" className="h-[50px] w-full min-w-[210px] rounded-[8px] px-8 py-0 text-[13px] sm:w-auto">
                 REQUEST DEMO
               </Button>
             </div>

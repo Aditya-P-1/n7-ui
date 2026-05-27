@@ -14,17 +14,17 @@ export default function HeroSection() {
   ];
 
   return (
-    <section className="relative flex min-h-[675px] items-start overflow-hidden bg-[#000D12] pb-16 pt-[280px]">
-      <div className="page-center-nudge relative z-10 mx-auto w-full max-w-[1026px] px-[55px]">
-        <div className="grid items-start gap-[70px] lg:grid-cols-[480px_1fr]">
+    <section className="relative flex min-h-[640px] items-start overflow-hidden bg-[#000D12] pb-12 pt-[84px] min-[360px]:min-h-[680px] min-[360px]:pt-[92px] md:min-h-[610px] md:pt-[128px] lg:min-h-[710px] lg:pt-[155px]">
+      <div className="page-center-nudge relative z-10 mx-auto w-full max-w-[1120px] px-4 min-[360px]:px-5 sm:px-8 lg:px-12">
+        <div className="grid items-start gap-10 min-[360px]:gap-14 lg:grid-cols-[520px_1fr] lg:gap-[72px]">
           
           {/* Left Content */}
-          <div className="flex flex-col items-start z-20">
+          <div className="z-20 flex min-w-0 flex-col items-start">
             <motion.h1 
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6 }}
-              className="mb-5 text-[46px] font-medium leading-[1.16] tracking-[-0.01em] text-[#EAF2F8]"
+              className="mb-5 max-w-full text-[30px] font-medium leading-[1.16] tracking-[-0.01em] text-[#EAF2F8] sm:text-[40px] md:text-[46px] lg:text-[52px]"
             >
               The new foundation <br /> of modern banking
             </motion.h1>
@@ -33,7 +33,7 @@ export default function HeroSection() {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.1 }}
-              className="mb-[34px] max-w-[310px] text-[11px] leading-[1.35] text-white/70"
+              className="mb-[34px] max-w-[330px] text-[10px] leading-[1.4] text-white/70 md:text-[11px] lg:text-[12px]"
             >
               We drive innovation and growth, provide seamless customer experience and operational excellence
             </motion.p>
@@ -42,12 +42,12 @@ export default function HeroSection() {
               initial={{ opacity: 0, y: 20 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.6, delay: 0.2 }}
-              className="mb-[84px] flex flex-wrap items-center gap-[13px]"
+              className="mb-10 flex w-full flex-col items-stretch gap-[13px] min-[360px]:mb-12 min-[420px]:flex-row sm:w-auto md:mb-[76px] lg:mb-[92px]"
             >
-              <Button variant="primary" className="h-[34px] min-w-[141px] rounded-[6px] px-6 py-0 text-[10px]">
+              <Button variant="primary" className="h-[34px] w-full min-w-0 rounded-[6px] px-6 py-0 text-[10px] sm:w-auto sm:min-w-[150px] lg:h-[38px] lg:min-w-[165px] lg:text-[11px]">
                 REQUEST DEMO
               </Button>
-              <Button variant="outline" className="h-[34px] min-w-[140px] rounded-[6px] px-6 py-0 text-[10px]">
+              <Button variant="outline" className="h-[34px] w-full min-w-0 rounded-[6px] px-6 py-0 text-[10px] sm:w-auto sm:min-w-[150px] lg:h-[38px] lg:min-w-[165px] lg:text-[11px]">
                 CONTACT US
               </Button>
             </motion.div>
@@ -59,12 +59,12 @@ export default function HeroSection() {
               transition={{ duration: 0.8, delay: 0.4 }}
               className="w-full"
             >
-              <p className="mb-[13px] text-xs text-white/65">Trusted By:</p>
-              <div className="flex items-center gap-x-[14px] whitespace-nowrap opacity-55">
+              <p className="mb-[10px] text-[10px] text-white/65 lg:text-[11px]">Trusted By:</p>
+              <div className="flex max-w-full flex-wrap items-center gap-x-[14px] gap-y-[10px] opacity-55 lg:flex-nowrap lg:gap-x-4">
                 {logos.map((logo, index) => (
                   <div key={index} className="flex items-center gap-[5px] text-[#9BAEC0] transition-all hover:text-white">
                     <LogoMark mark={logo.mark} />
-                    <span className="text-[10px] font-semibold tracking-tight">{logo.name}</span>
+                    <span className="text-[8px] font-semibold tracking-tight lg:text-[9px]">{logo.name}</span>
                   </div>
                 ))}
               </div>
@@ -76,14 +76,14 @@ export default function HeroSection() {
             initial={{ opacity: 0, scale: 0.95 }}
             animate={{ opacity: 1, scale: 1 }}
             transition={{ duration: 0.8, ease: "easeOut", delay: 0.2 }}
-            className="relative w-[395px]"
+            className="relative mx-auto mt-1 h-[176px] w-full max-w-[288px] min-[360px]:mt-2 min-[360px]:h-[198px] min-[360px]:max-w-[330px] sm:h-[250px] sm:max-w-[395px] md:h-auto lg:mx-0 lg:mt-0 lg:scale-[1.08]"
           >
             {/* Background Glow */}
-            <div className="absolute left-[120px] top-[-76px] h-[388px] w-[388px] rounded-full bg-[#0057FF]/35 blur-[118px]" />
-            <div className="absolute left-[232px] top-[-18px] h-[190px] w-[190px] rounded-full bg-[#0EA5E9]/20 blur-[70px]" />
+            <div className="absolute left-[34%] top-[-30px] h-[230px] w-[230px] rounded-full bg-[#0057FF]/35 blur-[82px] min-[360px]:left-[38%] min-[360px]:top-[-38px] min-[360px]:h-[260px] min-[360px]:w-[260px] min-[360px]:blur-[92px] sm:left-[120px] sm:top-[-76px] sm:h-[388px] sm:w-[388px] sm:blur-[118px]" />
+            <div className="absolute left-[60%] top-[-8px] h-[140px] w-[140px] rounded-full bg-[#0EA5E9]/20 blur-[58px] sm:left-[232px] sm:top-[-18px] sm:h-[190px] sm:w-[190px] sm:blur-[70px]" />
             
             {/* Main Woman Image (large rounded rectangle) */}
-            <div className="relative ml-[79px] aspect-[246/204] w-[246px] overflow-hidden rounded-[18px] border border-white/10">
+            <div className="relative ml-[66px] aspect-[246/204] w-[178px] overflow-hidden rounded-[18px] border border-white/10 min-[360px]:ml-[76px] min-[360px]:w-[205px] sm:ml-[79px] sm:w-[246px]">
               <img 
                 src="/images/woman-laptop.jpg" 
                 alt="Modern Banking" 
@@ -96,7 +96,7 @@ export default function HeroSection() {
               initial={{ opacity: 0, x: 20 }}
               animate={{ opacity: 1, x: 0 }}
               transition={{ delay: 0.6, duration: 0.7 }}
-              className="absolute right-[1px] top-[15px] z-20 w-[139px] rounded-[9px] border-[3px] border-[#A7B0B7] bg-white/90 p-[9px] shadow-2xl backdrop-blur-xl"
+              className="absolute right-[3px] top-[12px] z-20 w-[104px] rounded-[9px] border-[3px] border-[#A7B0B7] bg-white/90 p-[6px] shadow-2xl backdrop-blur-xl min-[360px]:right-[4px] min-[360px]:top-[14px] min-[360px]:w-[118px] min-[360px]:p-[7px] sm:right-[1px] sm:top-[15px] sm:w-[139px] sm:p-[9px]"
             >
               <div className="mb-[9px] flex items-center gap-[6px]">
                 <img 
@@ -135,7 +135,7 @@ export default function HeroSection() {
               initial={{ opacity: 0, y: 30 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ delay: 0.8, duration: 0.7 }}
-              className="absolute left-0 top-[102px] z-20 w-[166px] rounded-[9px] border-[3px] border-[#A7B0B7] bg-white/90 p-[7px] shadow-2xl backdrop-blur-xl"
+              className="absolute left-[8px] top-[72px] z-20 w-[124px] rounded-[9px] border-[3px] border-[#A7B0B7] bg-white/90 p-[5px] shadow-2xl backdrop-blur-xl min-[360px]:left-[10px] min-[360px]:top-[82px] min-[360px]:w-[142px] min-[360px]:p-[6px] sm:left-0 sm:top-[102px] sm:w-[166px] sm:p-[7px]"
             >
               <h5 className="mb-[7px] text-[8px] font-bold text-gray-900">Recent activity</h5>
               
@@ -173,7 +173,7 @@ export default function HeroSection() {
 }
 
 function LogoMark({ mark }: { mark: string }) {
-  const common = "h-[14px] w-[14px] shrink-0";
+  const common = "h-[10px] w-[10px] shrink-0";
 
   if (mark === "shells") {
     return (
@@ -204,7 +204,7 @@ function LogoMark({ mark }: { mark: string }) {
 
   if (mark === "artvenue") {
     return (
-      <svg className="h-[14px] w-[28px] shrink-0" viewBox="0 0 36 18" fill="none" aria-hidden="true">
+      <svg className="h-[10px] w-[20px] shrink-0" viewBox="0 0 36 18" fill="none" aria-hidden="true">
         <path d="M1 1h7l9 16h-7L1 1Zm9 0h7l9 16h-7L10 1Zm9 0h7l9 16h-7L19 1Z" fill="currentColor" />
       </svg>
     );

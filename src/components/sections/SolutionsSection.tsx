@@ -37,44 +37,41 @@ const solutions = [
 
 export default function SolutionsSection() {
   return (
-    <section className="relative overflow-hidden bg-[#000D12] py-24 md:py-32 border-t border-white/5">
+    <section className="relative overflow-hidden bg-[#000D12] py-16 min-[360px]:py-20 md:py-[102px] lg:py-[110px] border-t border-white/5">
       <div className="pointer-events-none absolute bottom-[-260px] right-[-140px] h-[560px] w-[560px] rounded-full bg-[#0057FF]/25 blur-[150px]" />
       <div className="pointer-events-none absolute bottom-[-180px] right-[130px] h-[320px] w-[320px] rounded-full bg-cyan-400/10 blur-[110px]" />
 
-      <div className="container-width relative z-10 grid gap-20 lg:grid-cols-[0.8fr_1.2fr]">
+      <div className="container-width relative z-10 grid gap-16 md:gap-20 lg:grid-cols-[0.82fr_1.18fr] lg:gap-20">
         {/* Left Column */}
         <div className="h-fit">
-          <h2 className="max-w-[400px] text-4xl md:text-5xl font-medium leading-[1.15] text-white">
+          <h2 className="max-w-full text-[30px] font-normal leading-[1.12] text-white min-[360px]:text-[34px] sm:max-w-[440px] sm:text-[38px] md:text-[41px] lg:text-[41px]">
             All of our solutions are tailor-made to your needs
           </h2>
 
-          <div className="mt-12">
-            <Button variant="outline" className="text-xs px-6 py-3 border-white/20">
+          <div className="mt-9 min-[360px]:mt-[52px]">
+            <Button variant="outline" className="h-[44px] min-w-[190px] rounded-[8px] border-white/80 px-8 py-0 text-[11px] tracking-[0.02em] min-[360px]:h-[49px] min-[360px]:min-w-[226px] min-[360px]:text-[12px]">
               REQUEST DEMO
             </Button>
           </div>
         </div>
 
         {/* Right Column Grid */}
-        <div className="grid gap-x-12 gap-y-20 sm:grid-cols-2">
+        <div className="grid gap-x-12 gap-y-14 sm:grid-cols-2 lg:gap-x-[78px] lg:gap-y-[58px]">
           {solutions.map((item, idx) => (
             <div key={idx} className="flex flex-col items-start">
-              <div className="mb-6 h-10 w-10 text-white/50">
+              <div className="mb-6 h-10 w-10 text-white/65 lg:h-[42px] lg:w-[42px]">
                 <SolutionIcon type={item.icon} />
               </div>
 
-              {/* Tag (if any) */}
-              {item.tag && (
-                <div className="mb-3 text-[10px] font-bold tracking-widest text-white/40 self-end">
-                  {item.tag}
-                </div>
-              )}
+              <div className="mb-3 flex h-[12px] w-full justify-end text-[10px] font-bold tracking-widest text-white/45">
+                {item.tag}
+              </div>
 
-              <h3 className="text-2xl font-medium text-white mb-6">
+              <h3 className="mb-[30px] text-[24px] font-normal leading-tight text-white/90 lg:text-[24px]">
                 {item.title}
               </h3>
 
-              <p className="text-sm leading-relaxed text-white/50 mb-8 max-w-[280px]">
+              <p className="mb-[28px] max-w-[310px] text-[16px] leading-[1.33] text-white/65">
                 {item.description}
               </p>
 
@@ -89,7 +86,7 @@ export default function SolutionsSection() {
 
 function LearnMoreButton() {
   return (
-    <button className="group mt-auto flex items-center gap-2 text-xs font-bold uppercase tracking-widest text-cyan-400 transition hover:text-cyan-300 focus-visible:outline-none">
+    <button className="group mt-auto inline-flex items-center justify-center gap-2 text-center text-xs font-bold uppercase tracking-widest text-cyan-400 transition hover:text-cyan-300 focus-visible:outline-none lg:text-[13px]">
       <span className="relative overflow-hidden pb-1">
         LEARN MORE
         <span className="absolute bottom-0 left-0 h-px w-full origin-left scale-x-100 bg-current transition-transform duration-300 group-hover:scale-x-0 group-focus-visible:scale-x-0 group-active:translate-x-full" />

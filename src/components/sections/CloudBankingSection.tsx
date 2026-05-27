@@ -15,7 +15,7 @@ const features = [
 
 export default function CloudBankingSection() {
   return (
-    <section className="relative overflow-hidden bg-[#000D12] py-24 md:py-32 border-t border-[#FFD700]/50 border-t-2 mt-4">
+    <section className="relative overflow-hidden bg-[#000D12] py-20 md:py-32 border-t border-[#FFD700]/50 border-t-2 mt-4">
       {/* Background Text Watermark */}
       <div className="pointer-events-none absolute left-[-36px] top-[84px] flex items-center justify-start opacity-25">
         <h2
@@ -29,11 +29,11 @@ export default function CloudBankingSection() {
       <div className="container-width relative z-10">
         
         {/* Top Block: Cloud Based Core Banking */}
-        <div className="mb-[120px] grid items-start gap-12 lg:grid-cols-[0.86fr_1.14fr]">
+        <div className="mb-20 grid items-start gap-12 md:mb-[120px] lg:grid-cols-[0.86fr_1.14fr]">
           
           {/* Left Content */}
-          <div className="pt-[18px] lg:pl-[84px]">
-            <h2 className="max-w-[455px] text-[29px] font-medium leading-[1.2] tracking-[-0.01em] text-[#EAF2F8] md:text-[34px]">
+          <div className="pt-[18px]">
+            <h2 className="max-w-full text-[28px] font-medium leading-[1.2] tracking-[-0.01em] text-[#EAF2F8] md:max-w-[455px] md:text-[34px]">
               A complete cloud-based core banking.
             </h2>
 
@@ -51,8 +51,8 @@ export default function CloudBankingSection() {
           </div>
 
           {/* Right Dashboard Image */}
-          <div className="relative -mr-10 flex justify-end pt-0">
-            <LaptopFrame widthClass="w-[520px]">
+          <div className="relative flex justify-center pt-0 lg:-mr-10 lg:justify-end">
+            <LaptopFrame widthClass="w-full md:w-[520px]">
               <img
                 src="/images/dashboard-3.png"
                 alt="AML Dashboard"
@@ -66,8 +66,8 @@ export default function CloudBankingSection() {
         <div className="grid items-start gap-20 lg:grid-cols-[1.08fr_0.92fr]">
           
           {/* Left Dashboard Image */}
-          <div className="relative -ml-[86px] pt-1">
-            <LaptopFrame widthClass="w-[560px]">
+          <div className="relative flex justify-center pt-1 lg:-ml-[86px] lg:block">
+            <LaptopFrame widthClass="w-full md:w-[560px]">
               <img
                 src="/images/dashboard-4.png"
                 alt="KYC Dashboard"
@@ -115,7 +115,7 @@ export default function CloudBankingSection() {
 
 function LearnMoreButton() {
   return (
-    <button className="group flex items-center gap-2 text-[10px] font-bold uppercase tracking-widest text-cyan-400 transition hover:text-cyan-300 focus-visible:outline-none">
+    <button className="group inline-flex items-center justify-center gap-2 text-center text-[10px] font-bold uppercase tracking-widest text-cyan-400 transition hover:text-cyan-300 focus-visible:outline-none">
       <span className="relative overflow-hidden pb-1">
         LEARN MORE
         <span className="absolute bottom-0 left-0 h-px w-full origin-left scale-x-100 bg-current transition-transform duration-300 group-hover:scale-x-0 group-focus-visible:scale-x-0 group-active:translate-x-full" />
@@ -134,7 +134,7 @@ function LaptopFrame({
   widthClass: string;
 }) {
   return (
-    <div className={`relative max-w-full ${widthClass}`}>
+    <div className={`relative max-w-[calc(100vw-40px)] ${widthClass}`}>
       <div className="overflow-hidden rounded-t-[9px] border-[2px] border-[#03A9F4] bg-[#020B12] p-[5px] shadow-2xl shadow-blue-900/30">
         <div className="aspect-[1063/810] overflow-hidden bg-[#D6DCE0]">
           {children}

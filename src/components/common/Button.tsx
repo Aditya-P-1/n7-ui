@@ -15,7 +15,7 @@ export default function Button({
   return (
     <button
       className={clsx(
-        "rounded-[8px] px-8 py-4 text-sm uppercase tracking-wide transition duration-300",
+        "inline-flex items-center justify-center rounded-[8px] px-8 py-4 text-center text-sm uppercase tracking-wide transition duration-300 lg:px-9 lg:py-[18px] lg:text-[15px]",
         {
           "bg-gradient-to-r from-blue-500 to-blue-700 text-white hover:opacity-90":
             variant === "primary",

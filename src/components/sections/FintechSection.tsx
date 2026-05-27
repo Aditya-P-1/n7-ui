@@ -49,7 +49,7 @@ const CaseVector = () => {
 
 function ReadMoreButton({ className = "" }: { className?: string }) {
   return (
-    <button className={`rounded-[5px] border border-white/40 px-12 py-[8px] text-[8px] font-medium uppercase tracking-wider text-white/45 transition hover:border-white/70 hover:text-white ${className}`}>
+    <button className={`inline-flex items-center justify-center rounded-[5px] border border-white/40 px-12 py-[8px] text-center text-[8px] font-medium uppercase tracking-wider text-white/45 transition hover:border-white/70 hover:text-white ${className}`}>
       READ MORE
     </button>
   );
@@ -57,7 +57,7 @@ function ReadMoreButton({ className = "" }: { className?: string }) {
 
 function ReadAllInsights() {
   return (
-    <button className="group flex items-center gap-1.5 text-[9px] font-bold uppercase tracking-widest text-[#00B4FD] transition hover:text-cyan-300">
+    <button className="group flex items-center justify-center gap-1.5 text-center text-[9px] font-bold uppercase tracking-widest text-[#00B4FD] transition hover:text-cyan-300">
       <span className="relative overflow-hidden pb-1">
         READ ALL INSIGHTS
         <span className="absolute bottom-0 left-0 h-px w-full origin-left scale-x-0 bg-current transition-transform duration-300 group-hover:scale-x-100 group-focus-visible:scale-x-100" />
@@ -87,7 +87,7 @@ export default function FintechSection() {
               Get yourself up-to-speed on all the things happening in fintech
             </h2>
             
-            <button className="rounded-[5px] border border-white/70 px-12 py-[10px] text-[9px] font-semibold uppercase tracking-widest text-white/80 transition hover:bg-white hover:text-black">
+            <button className="inline-flex items-center justify-center rounded-[5px] border border-white/70 px-12 py-[10px] text-center text-[9px] font-semibold uppercase tracking-widest text-white/80 transition hover:bg-white hover:text-black">
               INSIGHTS
             </button>
           </motion.div>

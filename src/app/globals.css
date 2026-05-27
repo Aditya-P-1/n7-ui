@@ -45,13 +45,13 @@ body {
 }
 
 .container-width {
-  @apply max-w-[1200px] mx-auto px-4 md:px-6 lg:px-8;
+  @apply max-w-[1120px] mx-auto px-5 sm:px-8 lg:px-12;
 }
 
 @media (min-width: 768px) {
   .container-width,
   .page-center-nudge {
-    transform: translateX(10px);
+    transform: translateX(0);
   }
 }
 
