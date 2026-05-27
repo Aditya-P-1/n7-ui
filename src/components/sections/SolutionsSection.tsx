@@ -1,3 +1,4 @@
+import { img } from "framer-motion/client";
 import Button from "../common/Button";
 
 const solutions = [
@@ -37,7 +38,7 @@ const solutions = [
 
 export default function SolutionsSection() {
   return (
-    <section className="relative overflow-hidden bg-[#000D12] py-16 min-[360px]:py-20 md:py-[102px] lg:py-[110px] border-t border-white/5">
+    <section className="relative overflow-hidden bg-[#000D12] py-16 min-[360px]:py-20 md:py-[102px] lg:py-[100px]">
       <div className="pointer-events-none absolute bottom-[-260px] right-[-140px] h-[560px] w-[560px] rounded-full bg-[#0057FF]/25 blur-[150px]" />
       <div className="pointer-events-none absolute bottom-[-180px] right-[130px] h-[320px] w-[320px] rounded-full bg-cyan-400/10 blur-[110px]" />
 
@@ -102,38 +103,32 @@ function SolutionIcon({ type }: { type: string }) {
 
   if (type === "core") {
     return (
-      <svg className={className} viewBox="0 0 48 48" fill="none" aria-hidden="true">
-        <path d="M24 6c8 0 10 6 8 12 6-2 12 0 12 8 0 7-6 10-12 8 2 6-1 12-8 12s-10-6-8-12c-6 2-12-1-12-8 0-8 6-10 12-8-2-6 0-12 8-12Z" stroke="currentColor" strokeWidth="1.3" />
-        <path d="M24 6c-6 7-5 15 0 18 5-3 6-11 0-18Zm0 18c-8-2-15 1-18 8 9 2 15-1 18-8Zm0 0c2 8-1 15-8 18-2-9 1-15 8-18Zm0 0c8 2 15-1 18-8-9-2-15 1-18 8Zm0 0c-2-8 1-15 8-18 2 9-1 15-8 18Z" stroke="currentColor" strokeWidth="1.1" />
-      </svg>
+      <img src={"/images/core.png"}/>
+
     );
   }
 
   if (type === "digital") {
     return (
-      <svg className={className} viewBox="0 0 48 48" fill="none" aria-hidden="true">
-        <path d="M24 20c-7-10 7-19 10-8 11-3 10 13 0 12 10 7 0 20-6 10-7 10-19-1-10-8-12 1-13-15-2-12 3-11 17-2 8 6Z" stroke="currentColor" strokeWidth="1.3" strokeLinecap="round" strokeLinejoin="round" />
-        <circle cx="24" cy="24" r="3" stroke="currentColor" strokeWidth="1.2" />
-      </svg>
+      <img src={"/images/digitalBanking.png"}/>
     );
   }
 
   if (type === "open") {
     return (
-      <svg className={className} viewBox="0 0 48 48" fill="none" aria-hidden="true">
-        <path d="M8 24c8-15 24-15 32 0-8 15-24 15-32 0Z" stroke="currentColor" strokeWidth="1.2" />
-        <path d="M24 8c15 8 15 24 0 32C9 32 9 16 24 8Z" stroke="currentColor" strokeWidth="1.2" />
-        <path d="M12 12l24 24M36 12 12 36" stroke="currentColor" strokeWidth="1" strokeLinecap="round" />
-      </svg>
+      <img src={"/images/openBanking.png"}/>
     );
   }
 
   if (type === "origination") {
     return (
-      <svg className={className} viewBox="0 0 48 48" fill="none" aria-hidden="true">
-        <path d="M24 4c0 12-8 20-20 20 12 0 20 8 20 20 0-12 8-20 20-20-12 0-20-8-20-20Z" stroke="currentColor" strokeWidth="1.3" />
-        <path d="M24 10c0 9-5 14-14 14 9 0 14 5 14 14 0-9 5-14 14-14-9 0-14-5-14-14Z" stroke="currentColor" strokeWidth="1.1" />
-      </svg>
+      <img src={"/images/loanOrigination.png"}/>
+    );
+  }
+
+  if (type === "management") {
+    return (
+      <img src={"/images/loanMangement.png"}/>
     );
   }
 

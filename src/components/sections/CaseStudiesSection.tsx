@@ -29,20 +29,7 @@ const caseStudies = [
 const CaseVector = () => {
   return (
     <div className="relative flex aspect-square w-[210px] shrink-0 items-center justify-center rounded-[8px] bg-[#071C49] p-[18px]">
-      <svg viewBox="0 0 194 194" className="h-full w-full" aria-hidden="true">
-        <g fill="#00B4FD">
-          <path d="M0 42c23 0 42-19 42-42 0 23 19 42 42 42-23 0-42 19-42 42C42 61 23 42 0 42Z" />
-          <path d="M110 42c23 0 42-19 42-42 0 23 19 42 42 42-23 0-42 19-42 42 0-23-19-42-42-42Z" />
-          <path d="M0 152c23 0 42-19 42-42 0 23 19 42 42 42-23 0-42 19-42 42 0-23-19-42-42-42Z" />
-          <path d="M110 152c23 0 42-19 42-42 0 23 19 42 42 42-23 0-42 19-42 42 0-23-19-42-42-42Z" />
-        </g>
-        <g fill="#071C49">
-          <path d="M24 42c10 0 18-8 18-18 0 10 8 18 18 18-10 0-18 8-18 18 0-10-8-18-18-18Z" />
-          <path d="M134 42c10 0 18-8 18-18 0 10 8 18 18 18-10 0-18 8-18 18 0-10-8-18-18-18Z" />
-          <path d="M24 152c10 0 18-8 18-18 0 10 8 18 18 18-10 0-18 8-18 18 0-10-8-18-18-18Z" />
-          <path d="M134 152c10 0 18-8 18-18 0 10 8 18 18 18-10 0-18 8-18 18 0-10-8-18-18-18Z" />
-        </g>
-      </svg>
+      <img src={"images/caseVector.png"}/>
     </div>
   );
 };
@@ -104,7 +91,7 @@ export default function CaseStudiesSection() {
   const currentStudy = caseStudies[currentIndex];
 
   return (
-    <section className="relative overflow-hidden border-t border-white/5 bg-[#000D12] py-16 text-white md:py-20">
+    <section className="relative overflow-hidden bg-[#000D12] py-16 text-white md:py-20">
       <div className="container-width relative z-10 max-w-[980px]">
         
         {/* Section Heading */}

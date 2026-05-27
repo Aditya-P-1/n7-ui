@@ -20,6 +20,8 @@ export default function Home() {
 
       <CloudBankingSection />
 
+      <CTASection brand="CB7" />
+
       <MarqueeSection />
 
       <DigitalBankingSection />
@@ -28,7 +30,7 @@ export default function Home() {
 
       <CaseStudiesSection />
 
-      <CTASection />
+      <CTASection brand="N7" />
 
       <Footer />
     </main>

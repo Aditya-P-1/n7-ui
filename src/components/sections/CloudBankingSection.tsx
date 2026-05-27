@@ -15,24 +15,24 @@ const features = [
 
 export default function CloudBankingSection() {
   return (
-    <section className="relative overflow-hidden bg-[#000D12] py-20 md:py-32 border-t border-[#FFD700]/50 border-t-2 mt-4">
+    <section className="relative overflow-hidden bg-[#000D12] py-20 md:py-32">
       {/* Background Text Watermark */}
-      <div className="pointer-events-none absolute left-[-36px] top-[84px] flex items-center justify-start opacity-25">
+      {/* <div className="pointer-events-none absolute left-[-36px] top-[84px] flex items-center justify-start opacity-40">
         <h2
           className="text-[300px] md:text-[500px] font-black leading-none text-transparent"
-          style={{ WebkitTextStroke: "1px rgba(0, 87, 255, 0.32)" }}
+          style={{ WebkitTextStroke: "1px rgba(0, 87, 255, 0.48)" }}
         >
           CB7
         </h2>
-      </div>
+      </div> */}
 
-      <div className="container-width relative z-10">
+      <div className="relative z-10 bg-[url('/images/CB7.png')] bg-size-[930px] bg-left-top bg-no-repeat">
         
         {/* Top Block: Cloud Based Core Banking */}
-        <div className="mb-20 grid items-start gap-12 md:mb-[120px] lg:grid-cols-[0.86fr_1.14fr]">
+        <div className="mb-20 flex items-center justify-between gap-12 md:mb-[120px] lg:grid-cols-[0.86fr_1.14fr]">
           
           {/* Left Content */}
-          <div className="pt-[18px]">
+          <div className="pt-[18px] pl-[80px]">
             <h2 className="max-w-full text-[28px] font-medium leading-[1.2] tracking-[-0.01em] text-[#EAF2F8] md:max-w-[455px] md:text-[34px]">
               A complete cloud-based core banking.
             </h2>
@@ -141,7 +141,6 @@ function LaptopFrame({
         </div>
       </div>
       <div className="relative left-1/2 h-[16px] w-[118%] -translate-x-1/2 rounded-b-[7px] border border-[#03A9F4] bg-[#001723]" />
-      <div className="mx-auto mt-[34px] h-[4px] w-[84%] rounded-full border border-white/25 bg-white/5" />
     </div>
   );
 }

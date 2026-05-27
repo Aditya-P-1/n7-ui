@@ -14,7 +14,7 @@ export default function HeroSection() {
   ];
 
   return (
-    <section className="relative flex min-h-[640px] items-start overflow-hidden bg-[#000D12] pb-12 pt-[84px] min-[360px]:min-h-[680px] min-[360px]:pt-[92px] md:min-h-[610px] md:pt-[128px] lg:min-h-[710px] lg:pt-[155px]">
+    <section className="relative flex min-h-[640px] items-start overflow-hidden bg-[#000D12] pb-12 pt-[84px] min-[360px]:min-h-[680px] min-[360px]:pt-[92px] md:min-h-[610px] md:pt-[128px] lg:min-h-[580px] lg:pt-[155px]">
       <div className="page-center-nudge relative z-10 mx-auto w-full max-w-[1120px] px-4 min-[360px]:px-5 sm:px-8 lg:px-12">
         <div className="grid items-start gap-10 min-[360px]:gap-14 lg:grid-cols-[520px_1fr] lg:gap-[72px]">
           
@@ -94,9 +94,9 @@ export default function HeroSection() {
             {/* Floating Card: Top Right - User Info & Balance */}
             <motion.div 
               initial={{ opacity: 0, x: 20 }}
-              animate={{ opacity: 1, x: 0 }}
+              animate={{ opacity: .9, x: 0 }}
               transition={{ delay: 0.6, duration: 0.7 }}
-              className="absolute right-[3px] top-[12px] z-20 w-[104px] rounded-[9px] border-[3px] border-[#A7B0B7] bg-white/90 p-[6px] shadow-2xl backdrop-blur-xl min-[360px]:right-[4px] min-[360px]:top-[14px] min-[360px]:w-[118px] min-[360px]:p-[7px] sm:right-[1px] sm:top-[15px] sm:w-[139px] sm:p-[9px]"
+              className="absolute right-[3px] top-[12px] z-20 w-[104px] rounded-[9px] border-[3px] border-[#A7B0B7] bg-white/90 p-[6px] shadow-2xl backdrop-blur-xl min-[360px]:right-[4px] min-[360px]:top-[14px] min-[360px]:w-[118px] min-[360px]:p-[7px] sm:right-[1px] sm:top-[15px] sm:w-[139px] sm:p-[9px] opacity-90"
             >
               <div className="mb-[9px] flex items-center gap-[6px]">
                 <img 
@@ -133,7 +133,7 @@ export default function HeroSection() {
             {/* Floating Card: Bottom Left - Recent Activity */}
             <motion.div 
               initial={{ opacity: 0, y: 30 }}
-              animate={{ opacity: 1, y: 0 }}
+              animate={{ opacity: 0.9, y: 0 }}
               transition={{ delay: 0.8, duration: 0.7 }}
               className="absolute left-[8px] top-[72px] z-20 w-[124px] rounded-[9px] border-[3px] border-[#A7B0B7] bg-white/90 p-[5px] shadow-2xl backdrop-blur-xl min-[360px]:left-[10px] min-[360px]:top-[82px] min-[360px]:w-[142px] min-[360px]:p-[6px] sm:left-0 sm:top-[102px] sm:w-[166px] sm:p-[7px]"
             >

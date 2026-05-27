@@ -29,7 +29,7 @@ export default function Footer() {
   ];
 
   return (
-    <footer className="relative overflow-hidden border-t border-white/5 bg-[#000D12] pb-12 pt-20 text-white select-none md:pt-24 lg:pb-16 lg:pt-28">
+    <footer className="relative overflow-hidden bg-[#000D12] pb-12 pt-20 text-white select-none md:pt-24 lg:pb-16 lg:pt-28">
       <div className="relative z-10 mx-auto grid w-full max-w-[1180px] gap-12 px-5 sm:px-8 lg:grid-cols-[440px_1fr] lg:gap-[52px] lg:px-10 xl:px-0">
         <div className="w-full max-w-[440px]">
           <FooterMark />
